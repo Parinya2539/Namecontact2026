@@ -1,1 +1,2 @@
 # Namecontact2026
+My name is Tom Bailey, and I have been told that you are the software decision-maker at ABC Supplies. I am reaching out to you today because my company, XYZ Software, has released a new product that your company might find helpful. Its proprietary algorithms can gather your customer contact and purchase information into an easy-to-use database. I hope to arrange a meeting with you to discuss the product and any software needs your company may have.
